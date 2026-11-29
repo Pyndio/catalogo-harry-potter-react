@@ -76,8 +76,6 @@ docs/                        # plano de testes, defeitos, tarefas, fluxo de Git
 
 ## Equipe
 
-> Preencher com os nomes reais (mínimo 5 integrantes: 1 Scrum Master, 2 Desenvolvedores, 2 Testadores).
-
 | Integrante | Matrícula | Papel | Contribuições |
 |------------|-----------|-------|---------------|
 | Pedro Pereira | 01927476 | Scrum Master | Criou o repositório e o quadro de Issues, acompanhou tarefas, revisou o README |
@@ -112,6 +110,7 @@ Plano completo em [`docs/PLANO_DE_TESTES.md`](docs/PLANO_DE_TESTES.md) e defeito
 | T09 Clicar novamente no botão | funciona normalmente | |
 | T10 Tela estreita (celular) | testado no console e sem erros | |
 
+testador 1 - testes do 1 ao 5 feitos e sem erro ou observações.
 testador 2 - testes do 06 ao 10 feitos e sem erro algum.
 
 ## Capturas de tela
