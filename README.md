@@ -116,8 +116,30 @@ testador 2 - testes do 06 ao 10 feitos e sem erro algum.
 
 ## Capturas de tela
 
+**Tela inicial**
+
+![Tela inicial](screenshots/estado-inicial.png)
+
+**Listagem (título e ano de publicação)**
+
 ![Listagem](screenshots/listagem.png)
+
+**Card de detalhes**
 
 ![Card de detalhes](screenshots/detalhes.png)
 
-> Salvar as imagens em `screenshots/` com esses nomes após rodar a aplicação.
+**Detalhes dos demais livros**
+
+![Câmara Secreta](screenshots/detalhes-camara-secreta.png)
+
+![Prisioneiro de Azkaban](screenshots/detalhes-prisioneiro-azkaban.png)
+
+![Cálice de Fogo](screenshots/detalhes-calice-fogo.png)
+
+![Ordem da Fênix](screenshots/detalhes-ordem-fenix.png)
+
+![Enigma do Príncipe](screenshots/detalhes-enigma-principe.png)
+
+![Relíquias da Morte](screenshots/detalhes-reliquias-morte.png)
+
+![Criança Amaldiçoada](screenshots/detalhes-crianca-amaldicoada.png)
