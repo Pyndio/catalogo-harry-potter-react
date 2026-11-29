@@ -80,11 +80,11 @@ docs/                        # plano de testes, defeitos, tarefas, fluxo de Git
 
 | Integrante | Papel | Contribuições |
 |------------|-------|---------------|
-| _Nome 1_ | Scrum Master | Criou o repositório e o quadro de Issues, acompanhou tarefas, revisou o README |
-| _Nome 2_ | Desenvolvedor 1 | Estrutura do projeto, botão e chamada à API (`feature-buscar-livros`) |
-| _Nome 3_ | Desenvolvedor 2 | Listagem e card de detalhes (`feature-listagem`, `feature-card-detalhes`) |
-| _Nome 4_ | Testador 1 | Cenários T01–T05, registro de defeitos |
-| _Nome 5_ | Testador 2 | Cenários T06–T10, validação da versão final na `main` |
+| Pedro Pereira | Scrum Master | Criou o repositório e o quadro de Issues, acompanhou tarefas, revisou o README |
+| Pedro Pereira | Desenvolvedor 1 | Estrutura do projeto, botão e chamada à API (`feature-buscar-livros`) |
+| Virginia Ratis | Desenvolvedor 2 | Listagem e card de detalhes (`feature-listagem`, `feature-card-detalhes`) |
+| Virginia Ratis | Testador 1 | Cenários T01–T05, registro de defeitos |
+| Pedro Pereira | Testador 2 | Cenários T06–T10, validação da versão final na `main` |
 
 ## Processo de desenvolvimento com Git
 
@@ -106,11 +106,13 @@ Plano completo em [`docs/PLANO_DE_TESTES.md`](docs/PLANO_DE_TESTES.md) e defeito
 | T03 Item da listagem (título e ano) | _Preencher_ | |
 | T04 Selecionar um livro | _Preencher_ | |
 | T05 Detalhes (título, ano, descrição, capa, páginas) | _Preencher_ | |
-| T06 Fechar card | _Preencher_ | |
-| T07 Indicador de carregamento | _Preencher_ | |
-| T08 Falha de API | _Preencher_ | |
-| T09 Clicar novamente no botão | _Preencher_ | |
-| T10 Tela estreita (celular) | _Preencher_ | |
+| T06 Fechar card | funciona e volta para listagem | |
+| T07 Indicador de carregamento | funcionamento normal | |
+| T08 Falha de API | no momento dos testes não houveram falhas de API | |
+| T09 Clicar novamente no botão | funciona normalmente | |
+| T10 Tela estreita (celular) | testado no console e sem erros | |
+
+testador 2 - testes do 06 ao 10 feitos e sem erro algum.
 
 ## Capturas de tela
 
