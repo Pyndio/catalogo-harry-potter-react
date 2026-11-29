@@ -78,13 +78,13 @@ docs/                        # plano de testes, defeitos, tarefas, fluxo de Git
 
 > Preencher com os nomes reais (mínimo 5 integrantes: 1 Scrum Master, 2 Desenvolvedores, 2 Testadores).
 
-| Integrante | Papel | Contribuições |
-|------------|-------|---------------|
-| Pedro Pereira | Scrum Master | Criou o repositório e o quadro de Issues, acompanhou tarefas, revisou o README |
-| Pedro Pereira | Desenvolvedor 1 | Estrutura do projeto, botão e chamada à API (`feature-buscar-livros`) |
-| Virginia Ratis | Desenvolvedor 2 | Listagem e card de detalhes (`feature-listagem`, `feature-card-detalhes`) |
-| Virginia Ratis | Testador 1 | Cenários T01–T05, registro de defeitos |
-| Pedro Pereira | Testador 2 | Cenários T06–T10, validação da versão final na `main` |
+| Integrante | Matrícula | Papel | Contribuições |
+|------------|-----------|-------|---------------|
+| Pedro Pereira | 01927476 | Scrum Master | Criou o repositório e o quadro de Issues, acompanhou tarefas, revisou o README |
+| Pedro Pereira | 01927476 | Desenvolvedor 1 | Estrutura do projeto, botão e chamada à API (feature-buscar-livros) |
+| Virginia Ratis | 01927477 | Desenvolvedor 2 | Listagem e card de detalhes (feature-listagem, feature-card-detalhes) |
+| Virginia Ratis | 01927477 | Testador 1 | Cenários T01–T05, registro de defeitos |
+| Pedro Pereira | 01927476 | Testador 2 | Cenários T06–T10, validação da versão final na main |
 
 ## Processo de desenvolvimento com Git
 
@@ -101,11 +101,11 @@ Plano completo em [`docs/PLANO_DE_TESTES.md`](docs/PLANO_DE_TESTES.md) e defeito
 
 | Teste | Resultado | Observações |
 |-------|-----------|-------------|
-| T01 Abrir a aplicação | _Preencher (Passou/Falhou)_ | |
-| T02 Clicar em "Buscar Livros" | _Preencher_ | |
-| T03 Item da listagem (título e ano) | _Preencher_ | |
-| T04 Selecionar um livro | _Preencher_ | |
-| T05 Detalhes (título, ano, descrição, capa, páginas) | _Preencher_ | |
+| T01 Abrir a aplicação | aplicação abre normalmente no vite | |
+| T02 Clicar em "Buscar Livros" | buscar funciona pra todos e abre a lista dos 8 livros | |
+| T03 Item da listagem (título e ano) | 8 livros na listagem | |
+| T04 Selecionar um livro | ao selecionar os livros aparece como esperado descrição e paginas | |
+| T05 Detalhes (título, ano, descrição, capa, páginas) | tudo corretamente vindo da API | |
 | T06 Fechar card | funciona e volta para listagem | |
 | T07 Indicador de carregamento | funcionamento normal | |
 | T08 Falha de API | no momento dos testes não houveram falhas de API | |
